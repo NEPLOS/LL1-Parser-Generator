@@ -31,13 +31,16 @@ Y -> *X
 
 
 ## 📂 Project Structure
+
+```
 .
-├── include  
-├── lib  
-│   └── LL1.h  
-├── Makefile  
-├── output  
-├── README.md  
-└── src  
-    ├── LL1.cpp  
-    └── main.cpp  
+├── include
+├── lib
+│   └── LL1.h
+├── Makefile
+├── output
+├── README.md
+└── src
+    ├── LL1.cpp
+    └── main.cpp
+```
