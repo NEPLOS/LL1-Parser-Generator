@@ -18,9 +18,9 @@ This project builds the **FIRST** and **FOLLOW** sets of a context-free grammar,
 
 ## 🧩 Example Grammar
 
-S -> XYX
-X -> Y+ | -X | ~
-Y -> *X
+S -> XYX  
+X -> Y+ | -X | ~  
+Y -> *X  
 
 ```~``` represents lambda (ε).
 
@@ -32,12 +32,12 @@ Y -> *X
 
 ## 📂 Project Structure
 .
-├── include
-├── lib
-│   └── LL1.h
-├── Makefile
-├── output
-├── README.md
-└── src
-    ├── LL1.cpp
-    └── main.cpp
+├── include  
+├── lib  
+│   └── LL1.h  
+├── Makefile  
+├── output  
+├── README.md  
+└── src  
+    ├── LL1.cpp  
+    └── main.cpp  
